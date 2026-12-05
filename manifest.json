@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Low Rating Filter",
+  "version": "1.2",
+  "description": "Filter Amazon search results to show only listings within a chosen star range.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Star Range Filter"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.com/*",
+        "https://www.amazon.co.uk/*",
+        "https://www.amazon.ca/*",
+        "https://www.amazon.in/*",
+        "https://www.amazon.com.au/*",
+        "https://www.amazon.de/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

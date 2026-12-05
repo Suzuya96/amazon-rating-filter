@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 250px; margin: 0; padding: 14px; background: #131921; color: #fff;
+           font-family: Arial, sans-serif; font-size: 13px; }
+    h1 { font-size: 14px; color: #febd69; margin: 0 0 10px; display: flex;
+         justify-content: space-between; align-items: center; }
+    .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+    input[type=number] { width: 60px; padding: 3px 5px; border: none; border-radius: 4px; color: #000; }
+    .presets { display: flex; gap: 4px; margin-bottom: 10px; }
+    button { flex: 1; padding: 4px 0; border: 1px solid #37475a; border-radius: 4px;
+             background: #232f3e; color: #fff; cursor: pointer; font-size: 11px; }
+    button:hover { background: #37475a; }
+    label.chk { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    .hint { margin-top: 10px; font-size: 11px; color: #aaa; }
+  </style>
+</head>
+<body>
+  <h1><span>Star Range Filter</span><input type="checkbox" id="enabled" title="Enable/Disable"></h1>
+  <div class="row">
+    <label>Min <input type="number" id="min" min="0" max="5" step="0.1"></label>
+    <label>Max <input type="number" id="max" min="0" max="5" step="0.1"></label>
+  </div>
+  <div class="presets">
+    <button data-min="1" data-max="2">1–2</button>
+    <button data-min="2" data-max="3">2–3</button>
+    <button data-min="3" data-max="3.5">3–3.5</button>
+    <button data-min="1" data-max="5">All</button>
+  </div>
+  <label class="chk"><input type="checkbox" id="unrated"> Hide unrated items</label>
+  <label class="chk" style="margin-top:8px;"><input type="checkbox" id="sponsored"> Hide sponsored items</label>
+  <div class="hint">Works on Amazon search results pages.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
