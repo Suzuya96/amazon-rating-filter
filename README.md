@@ -25,5 +25,5 @@ Built with help from Claude.
 3. Open your browser and navigate to `chrome://extensions` (or `brave://extensions`).
 4. Toggle **Developer mode** ON in the top-right corner.
 5. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
-```[cite: 6, 7, 8]# amazon-rating-filter
-Chrome extension (Manifest V3) to filter Amazon search results by custom star rating ranges, with toggles to hide unrated and sponsored listings.
+
+
